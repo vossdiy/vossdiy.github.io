@@ -52,6 +52,7 @@
 
     html {
       scrollbar-gutter: stable;
+      scroll-behavior: smooth;
     }
 
     html, body {
@@ -195,7 +196,7 @@
       margin-bottom: 0.45rem;
     }
 
-    .back-link {
+    .top-link {
       display: inline-block;
       margin-top: 0.75rem;
       font-size: 0.9rem;
@@ -209,7 +210,7 @@
       transition: border-color 0.15s ease, color 0.15s ease;
     }
 
-    .back-link:hover {
+    .top-link:hover {
       border-color: var(--primary);
       color: var(--primary-dark);
     }
@@ -235,11 +236,12 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
       * { transition: none !important; }
     }
   </style>
 </head>
-<body>
+<body id="top">
   <header class="site">
     <div class="wrap">
       <div class="brand">
@@ -323,7 +325,7 @@
           </p>
         </section>
 
-        <a class="back-link" href="index.html">← Zurück zu den Werkzeugen</a>
+        <a class="top-link" href="#top">↑ Nach oben</a>
       </div>
     </div>
   </main>
