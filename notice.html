@@ -3,12 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Impressum — #DIY</title>
+  <title>Impressum und Hosting — #DIY</title>
   <meta name="description" content="Impressum und rechtliche Angaben für voss.diy">
   <meta name="robots" content="noindex, follow">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f5f8f9;
@@ -60,7 +57,7 @@
       padding: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -102,7 +99,6 @@
     }
 
     .brand .mark {
-      font-family: 'Space Grotesk', sans-serif;
       font-weight: 700;
       font-size: 1.15rem;
       letter-spacing: 0.01em;
@@ -116,6 +112,7 @@
 
     nav.site-nav {
       display: flex;
+      flex-wrap: wrap;
       gap: 20px;
       font-size: 0.92rem;
     }
@@ -145,7 +142,6 @@
 
     /* Typografie & Inhalt */
     h1 {
-      font-family: 'Space Grotesk', sans-serif;
       font-size: clamp(1.6rem, 3.5vw, 2rem);
       font-weight: 600;
       line-height: 1.25;
@@ -163,7 +159,6 @@
     }
 
     h2 {
-      font-family: 'Space Grotesk', sans-serif;
       font-size: 1.05rem;
       font-weight: 600;
       margin: 0 0 0.5rem;
@@ -249,7 +244,7 @@
         <nav class="site-nav" aria-label="Hauptnavigation">
           <a href="index.html#tools">Werkzeuge</a>
           <a href="blog.html">Blog</a>
-          <a href="notice.html" aria-current="page">Impressum</a>
+          <a href="notice.html" aria-current="page">Impressum und Hosting</a>
         </nav>
       </div>
     </div>
@@ -258,8 +253,8 @@
   <main>
     <div class="wrap">
       <div class="content">
-        <h1>Impressum</h1>
-        <p class="subtitle">Rechtliche Angaben und Kontaktinformationen für voss.diy.</p>
+        <h1>Impressum und Hosting</h1>
+        <p class="subtitle">Rechtliche Angaben, Kontakt- und Hostinginformationen für voss.diy.</p>
 
         <div class="card">
           <span class="label">Angaben gemäß § 5 DDG</span>
@@ -310,8 +305,24 @@
         <section>
           <h2>Verbraucherstreitbeilegung</h2>
           <p>
-            Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+            Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
             Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
+          </p>
+        </section>
+
+        <section>
+          <h2>Hosting über GitHub Pages</h2>
+          <p>
+            Ich hoste meine Website bei GitHub Pages. Anbieter ist die GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (für Nutzer im Europäischen Wirtschaftsraum: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande).
+          </p>
+          <p>
+            Wenn Sie meine Website besuchen, erfasst GitHub automatisch sogenannte Server-Logfiles, die Ihr Browser übermittelt (darunter Ihre IP-Adresse, Browsertyp, Betriebssystem, Referrer-URL sowie Datum und Uhrzeit des Zugriffs). Dies ist technisch notwendig, um die Website stabil und sicher auszuliefern.
+          </p>
+          <p>
+            Die Verarbeitung erfolgt auf Grundlage meines berechtigten Interesses an einer zuverlässigen Bereitstellung meiner Website gemäß Art. 6 Abs. 1 lit. f DSGVO. Eine Datenübertragung in die USA kann nicht ausgeschlossen werden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert, wodurch ein angemessenes Datenschutzniveau gewährleistet wird.
+          </p>
+          <p>
+            Weitere Informationen entnehmen Sie der Datenschutzerklärung von GitHub: <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com</a>
           </p>
         </section>
 

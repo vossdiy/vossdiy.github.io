@@ -4,9 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>#DIY  Werkzeuge & mehr</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #f5f8f9;
@@ -56,7 +53,7 @@
     padding: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 
@@ -93,7 +90,6 @@
   }
 
   .brand .mark {
-    font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
     font-size: 1.15rem;
     letter-spacing: 0.01em;
@@ -107,6 +103,7 @@
 
   nav.site-nav {
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     font-size: 0.92rem;
   }
@@ -130,7 +127,6 @@
   }
 
   .hero h1 {
-    font-family: 'Space Grotesk', sans-serif;
     font-weight: 600;
     font-size: clamp(1.7rem, 4vw, 2.3rem);
     line-height: 1.25;
@@ -151,7 +147,6 @@
   }
 
   section.tools h2 {
-    font-family: 'Space Grotesk', sans-serif;
     font-size: 0.98rem;
     font-weight: 600;
     color: var(--muted);
@@ -187,7 +182,6 @@
   }
 
   .tool-title {
-    font-family: 'Space Grotesk', sans-serif;
     font-weight: 600;
     font-size: 1.08rem;
   }
@@ -280,7 +274,7 @@
       <nav class="site-nav" aria-label="Hauptnavigation">
         <a href="#tools">Werkzeuge</a>
         <a href="blog.html">Blog</a>
-        <a href="notice.html">Impressum</a>
+        <a href="notice.html">Impressum und Hosting</a>
       </nav>
     </div>
   </div>
@@ -320,7 +314,7 @@
 <footer class="site">
   <div class="wrap">
     <span>#DIY</span>
-    <a href="notice.html">Impressum / legal notice</a>
+    <a href="notice.html">Impressum und Hosting</a>
   </div>
 </footer>
 
