@@ -1,25 +1,282 @@
 <!DOCTYPE html>
-
 <html lang="de">
-  <head>
-    <link rel="stylesheet" href="css/style.css">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum — #DIY</title>
+  <meta name="description" content="Impressum und rechtliche Angaben für voss.diy">
+  <meta name="robots" content="noindex, follow">
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #18181b;
+      --accent-subtle: #f4f4f5;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
 
-        <!-- Favicons Start-->
-        <!-- Für Apple-Geräte -->
-        <link rel="apple-touch-icon" sizes="180x180" href="images/icons/apple-touch-icon-180x180.png">
-        <!-- Für Browser -->
-        <link rel="shortcut icon" type="image/x-icon" href="images/icons/favicon-32x32.ico">
-        <link rel="icon" type="image/png" sizes="96x96" href="images/icons/favicon-96x96.png">
-        <!-- Für Windows -->
-        <meta name="msapplication-square310x310logo" content="images/icons/mstile-310x310.png">
-        <meta name="msapplication-TileColor" content="008cba">
-        <!-- Favicons Ende-->
-  </head>
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f11;
+        --surface: #18181b;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #f4f4f5;
+        --accent-subtle: #27272a;
+      }
+    }
 
-  <body>
-    <h1>under construction</h3>
-    <p>this site is under construction</p>
-    <a href="/index.html">back home</a>
-  </body>
+    * {
+      box-sizing: border-box;
+    }
 
+    html {
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 1.25rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2rem 0 4rem;
+    }
+
+    /* Navigation passend zur Startseite */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.925rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      color: var(--text);
+    }
+
+    nav a[aria-current="page"] {
+      font-weight: 600;
+    }
+
+    /* Typografie & Inhalt */
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 2.25rem;
+      font-size: 1rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.6rem;
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .label {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+
+    a {
+      color: var(--text);
+      text-underline-offset: 3px;
+      text-decoration-color: var(--muted);
+    }
+
+    a:hover {
+      text-decoration-color: var(--text);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 1rem;
+      font-family: var(--mono);
+      font-size: 0.875rem;
+      text-decoration: none;
+      padding: 0.45rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .back-link:hover {
+      background: var(--accent-subtle);
+      border-color: var(--muted);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="/"><span>#</span>DIY</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="/">Werkzeuge</a>
+        <a href="/impressum.html" aria-current="page">Impressum</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Impressum</h1>
+      <p class="subtitle">Rechtliche Angaben und Kontaktinformationen für voss.diy.</p>
+
+      <div class="card">
+        <span class="label">Angaben gemäß § 5 DDG</span>
+        <p>
+          <strong>[Vor- und Nachname]</strong><br>
+          [Straße und Hausnummer]<br>
+          [PLZ] [Ort]<br>
+          [Land, z. B. Deutschland]
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">Kontakt</span>
+        <p>
+          E-Mail: <a href="mailto:[deine@email.de]">[deine@email.de]</a><br>
+          Telefon: [Telefonnummer, z. B. +49 40 12345678]
+        </p>
+      </div>
+
+      <!-- Optional: Nur einblenden, falls eine USt-IdNr. vorhanden ist
+      <section>
+        <h2>Umsatzsteuer-ID</h2>
+        <p>
+          Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>
+          [DE123456789]
+        </p>
+      </section>
+      -->
+
+      <!-- Optional: Nur erforderlich bei journalistisch-redaktionellen Inhalten
+      <section>
+        <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <p>
+          [Vor- und Nachname]<br>
+          [Straße und Hausnummer, PLZ Ort]
+        </p>
+      </section>
+      -->
+
+      <section>
+        <h2>Hinweis zur Funktionsweise der Werkzeuge</h2>
+        <p>
+          Die auf dieser Website bereitgestellten Werkzeuge laufen lokal im jeweiligen Webbrowser.
+          Eingegebene Daten und Dateien werden nicht an einen Server übertragen oder dort gespeichert.
+        </p>
+      </section>
+
+      <section>
+        <h2>Verbraucherstreitbeilegung</h2>
+        <p>
+          Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+          Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
+        </p>
+      </section>
+
+      <section>
+        <h2>Haftung für Inhalte und Links</h2>
+        <p>
+          Die Inhalte dieser Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit,
+          Vollständigkeit und Aktualität der Inhalte wird jedoch keine Gewähr übernommen.
+          Soweit auf externe Websites verlinkt wird, sind für deren Inhalte ausschließlich deren
+          jeweilige Betreiber verantwortlich.
+        </p>
+      </section>
+
+      <a class="back-link" href="/">← Zurück zu den Werkzeugen</a>
+    </main>
+
+    <footer>
+      <span>#DIY — kleine Werkzeuge</span>
+      <span>Ohne Konto, ohne Server, ohne Schnickschnack.</span>
+    </footer>
+  </div>
+</body>
 </html>
