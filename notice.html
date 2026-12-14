@@ -50,6 +50,10 @@
 
     * { box-sizing: border-box; }
 
+    html {
+      scrollbar-gutter: stable;
+    }
+
     html, body {
       margin: 0;
       padding: 0;
@@ -63,7 +67,6 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      line-height: 1.65;
     }
 
     a {
@@ -128,7 +131,6 @@
 
     nav.site-nav a[aria-current="page"] {
       color: var(--text);
-      font-weight: 600;
     }
 
     main {
@@ -137,6 +139,7 @@
 
     .content {
       padding: 40px 0 48px;
+      line-height: 1.65;
     }
 
     /* Typografie & Inhalt */
@@ -243,6 +246,7 @@
         <a class="mark" href="index.html">#<span>DIY</span></a>
         <nav class="site-nav" aria-label="Hauptnavigation">
           <a href="index.html#tools">Werkzeuge</a>
+          <a href="blog.html">Blog</a>
           <a href="notice.html" aria-current="page">Impressum</a>
         </nav>
       </div>
